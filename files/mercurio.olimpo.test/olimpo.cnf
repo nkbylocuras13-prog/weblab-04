@@ -1,0 +1,22 @@
+default_bits = 2048
+default_keyfile = /etc/ssl/private/olimpo.test.key
+distinguished_name = req_distinguished_name
+x509_extensions = v3_req
+prompt = no
+
+[ req_distinguished_name ]
+countryName = ES
+stateOrProvinceName = Andalucía
+localityName = Granada
+organizationName = Olimpo SA
+organizationalUnitName = OlimpoDev
+commonName = *.olimpo.test
+emailAddress = webmaster@olimpo.test
+
+[ v3_req ]
+basicConstraints = CA:FALSE
+keyUsage = nonRepudiation, digitalSignature, keyEncipherment
+subjectAltName = @alt_names
+[ alt_names ]
+DNS.1 = *.olimpo.test
+DNS.2 = olimpo.test

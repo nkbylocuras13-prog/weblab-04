@@ -1,0 +1,21 @@
+; olimpo.test.dns
+;
+; Fernando Raya <fraya@ieszaidinvergeles.org>
+;
+
+$ORIGIN olimpo.test.
+$TTL	86400
+
+@	IN	SOA	ns1.olimpo.test. root.olimpo.test. (
+			      3		; Serial
+			 604800		; Refresh
+			  86400		; Retry
+			2419200		; Expire
+			  86400 )	; Negative Cache TTL
+;
+@	  IN	NS	ns1
+ns1	  IN	A	192.168.57.10
+mercurio  IN    A       192.168.57.11
+
+apolo IN CNAME mercurio
+atenea IN CNAME mercurio

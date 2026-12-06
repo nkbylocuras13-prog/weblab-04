@@ -1,0 +1,4 @@
+AuthType Basic
+AuthName "Acceso privado de Apolo"
+AuthUserFile /etc/apache2/.htpasswd-apolo
+Require valid-user
