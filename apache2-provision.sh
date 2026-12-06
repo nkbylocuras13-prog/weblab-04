@@ -10,7 +10,7 @@ cp /vagrant/files/mercurio.olimpo.test/atenea.olimpo.test.ssl.conf /etc/apache2/
 
 # Habilitar los módulos de autenticación y SSL
 
-a2enmod auth_basic authn_file authz_user ssl
+a2enmod auth_basic authn_file authz_user ssl status
 
 # Generar certificado autofirmado con SAN y asegurar permisos
 
@@ -44,6 +44,11 @@ apt-get install -y ufw
 ufw allow ssh
 ufw allow "WWW Full"
 ufw --force enable
+
+
+# Instalar herramientas: curl y apachetop (monitorización)
+
+apt-get install -y curl apachetop
 
 # Reiniciar el servicio
 
